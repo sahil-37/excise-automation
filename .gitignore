@@ -1,0 +1,28 @@
+# Business records - invoices, filled returns, sales exports.
+# Nothing here belongs in version control.
+*.pdf
+*.xlsx
+*.xlsm
+*.csv
+*.zip
+
+# Month working folders
+cigarette*/
+cigarettes*/
+done/
+
+# Browser profile from fetch_invoices.py (contains vendor portal sessions)
+.excise_browser_profile/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
+
+# Screenshots are the exception: these are sanitised and intentionally tracked.
+!docs/screenshots/*.png
